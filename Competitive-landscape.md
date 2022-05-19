@@ -6,18 +6,23 @@ There is a comprehensive report talking about the pros and cons of the different
 
 ### **The OG 'Open Source' Projects**
 
-**Community Weaver 3** 
-*Old, clunky and used by thousands of time banks so fits in this category. Not actually open-source but it sort of fits in this category because its paid for by a non-profit etc. No mobile app function*
-https://timebanks.org/communityweaver3/
-
-**Comunity Forge **
-*Also old and clunky and used for a lot of groups. True open source.* Also has no mobile app.
-https://communityforge.net/en/our-solutions
 
 **Cyclos 3 / Cyclos 4**
-*This is the most capable system and was truly open source up through version 3. Version 4 the licensing became 'complicated' and the intention much more commercial. Which is a shame because the mobile app is pretty capable but very payment / small business focused (as opposed to person to person)*
+*This is the most capable system but still very 'web 1.0' in UX experience. and was truly open source up through version 3. Version 4 the licensing became 'complicated' and the intention much more commercial. Which is a shame because the mobile app is pretty capable but very payment / small business focused (as opposed to person to person)*
 https://www.cyclos.org/products/cyclos3/features/
 https://www.cyclos.org/mobile-app/
+
+
+**Comunity Forge **
+*Also used for a lot of groups. True open source. Pretty old and clunk from a UX perspective. No mobile app.*
+https://communityforge.net/en/our-solutions
+
+**Community Weaver 3**
+ 
+*Pretty old and clunky and yet used by hundreds of timebanks worldwide. Not actually open-source but it's paid for by a non-profit and has been around forever so fits into this category. No mobile app function*
+
+https://timebanks.org/communityweaver3/
+
 
 
 
