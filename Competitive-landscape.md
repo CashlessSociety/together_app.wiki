@@ -39,10 +39,9 @@ https://timerepublik.com/search
 
 ### The crypto kids 
 
-**Trustlines **
+**Trustlines**
 *There are many many many projects that are vaguely related to our function but also in crypto space. Most don't have any 'real' traction, however, so I'm only going to list a couple. I really like Trustlines which is pretty cool and has some aspects that are open source and some that are not open source. They don't quite match our needs because they are very payment focused not community engagement focused, however.*
-https://trustlines.app/#/
-
+https://trustlines.app | https://trustlines.network/explorer 
 
 
 **Resource Network**
